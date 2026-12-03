@@ -1,8 +1,10 @@
 {
  "active": [
+  "funding_stress",
   "vol_normalizing"
  ],
  "fired": {
+  "funding_stress": "2026-12-03",
   "vol_capitulation": "2026-11-24",
   "vol_normalizing": "2026-12-02",
   "vol_shock": "2026-11-17"
