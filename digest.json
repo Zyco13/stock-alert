@@ -3,116 +3,6 @@
   {
    "alerted": false,
    "new": true,
-   "price": 674.0,
-   "score": 58.65,
-   "sentiment": null,
-   "spy": 736.448,
-   "stage": "moving",
-   "ticker": "MU",
-   "ts": "2026-11-05T18:55:29Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 831.13,
-   "score": 53.38,
-   "sentiment": null,
-   "spy": 736.448,
-   "stage": "moving",
-   "ticker": "SNDK",
-   "ts": "2026-11-05T18:55:29Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 183.0,
-   "score": 44.16,
-   "sentiment": null,
-   "spy": 736.448,
-   "stage": "moving",
-   "ticker": "NVDA",
-   "ts": "2026-11-05T18:55:29Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 354.33,
-   "score": 41.53,
-   "sentiment": null,
-   "spy": 736.448,
-   "stage": "late",
-   "ticker": "APP",
-   "ts": "2026-11-05T18:55:29Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 156.51,
-   "score": 31.62,
-   "sentiment": null,
-   "spy": 736.448,
-   "stage": "moving",
-   "ticker": "QCOM",
-   "ts": "2026-11-05T18:55:29Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 17.875,
-   "score": 18.59,
-   "sentiment": null,
-   "spy": 736.75,
-   "stage": "moving",
-   "ticker": "DKNG",
-   "ts": "2026-11-06T18:20:48Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 190.655,
-   "score": 17.88,
-   "sentiment": null,
-   "spy": 736.75,
-   "stage": "late",
-   "ticker": "ABNB",
-   "ts": "2026-11-06T18:20:48Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 3.095,
-   "score": 17.65,
-   "sentiment": null,
-   "spy": 736.75,
-   "stage": "moving",
-   "ticker": "LINK",
-   "ts": "2026-11-06T18:20:48Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 36.16,
-   "score": 16.88,
-   "sentiment": null,
-   "spy": 736.75,
-   "stage": "early",
-   "ticker": "INOD",
-   "ts": "2026-11-06T18:20:48Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 113.7,
-   "score": 15.77,
-   "sentiment": null,
-   "spy": 736.75,
-   "stage": "early",
-   "ticker": "ORCL",
-   "ts": "2026-11-06T18:20:48Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
    "price": 186.64,
    "score": 25.72,
    "sentiment": null,
@@ -1374,341 +1264,64 @@
    "stage": "early",
    "ticker": "COST",
    "ts": "2026-12-04T19:51:41Z"
+  },
+  {
+   "alerted": false,
+   "new": true,
+   "price": 12.62,
+   "score": 37.1,
+   "sentiment": null,
+   "spy": 728.08,
+   "stage": "early",
+   "ticker": "AG",
+   "ts": "2026-12-07T02:31:36Z"
+  },
+  {
+   "alerted": false,
+   "new": true,
+   "price": 39.29,
+   "score": 22.03,
+   "sentiment": null,
+   "spy": 728.08,
+   "stage": "early",
+   "ticker": "GLP",
+   "ts": "2026-12-07T02:31:36Z"
+  },
+  {
+   "alerted": false,
+   "new": true,
+   "price": 68.56,
+   "score": 20.21,
+   "sentiment": null,
+   "spy": 728.08,
+   "stage": "early",
+   "ticker": "PB",
+   "ts": "2026-12-07T02:31:36Z"
+  },
+  {
+   "alerted": false,
+   "new": true,
+   "price": 75.04,
+   "score": 15.93,
+   "sentiment": null,
+   "spy": 728.08,
+   "stage": "early",
+   "ticker": "IBKR",
+   "ts": "2026-12-07T02:31:36Z"
+  },
+  {
+   "alerted": false,
+   "new": true,
+   "price": 72.95,
+   "score": 15.61,
+   "sentiment": null,
+   "spy": 728.08,
+   "stage": "early",
+   "ticker": "NYT",
+   "ts": "2026-12-07T02:31:36Z"
   }
  ],
  "snapshots": [
-  {
-   "rows": {
-    "AAA": [
-     5,
-     75
-    ],
-    "AAPL": [
-     8,
-     47
-    ],
-    "AGI": [
-     18,
-     17
-    ],
-    "ALL": [
-     10,
-     39
-    ],
-    "AM": [
-     15,
-     24
-    ],
-    "AMD": [
-     49,
-     4
-    ],
-    "AMZN": [
-     13,
-     29
-    ],
-    "API": [
-     6,
-     68
-    ],
-    "APLD": [
-     8,
-     53
-    ],
-    "ARKK": [
-     6,
-     64
-    ],
-    "ARM": [
-     5,
-     80
-    ],
-    "ASML": [
-     9,
-     44
-    ],
-    "ASTS": [
-     22,
-     14
-    ],
-    "AVGO": [
-     10,
-     38
-    ],
-    "BE": [
-     6,
-     60
-    ],
-    "CC": [
-     8,
-     51
-    ],
-    "CD": [
-     8,
-     52
-    ],
-    "COST": [
-     12,
-     34
-    ],
-    "CRWV": [
-     19,
-     16
-    ],
-    "DC": [
-     5,
-     79
-    ],
-    "DTE": [
-     42,
-     5
-    ],
-    "ES": [
-     8,
-     48
-    ],
-    "ET": [
-     21,
-     15
-    ],
-    "EU": [
-     9,
-     46
-    ],
-    "FCF": [
-     6,
-     66
-    ],
-    "FOR": [
-     5,
-     78
-    ],
-    "GME": [
-     33,
-     10
-    ],
-    "GOOG": [
-     34,
-     8
-    ],
-    "GOOGL": [
-     11,
-     36
-    ],
-    "IBM": [
-     6,
-     56
-    ],
-    "INTC": [
-     5,
-     69
-    ],
-    "IP": [
-     16,
-     21
-    ],
-    "IQ": [
-     14,
-     27
-    ],
-    "IREN": [
-     13,
-     32
-    ],
-    "IT": [
-     16,
-     22
-    ],
-    "JUST": [
-     6,
-     61
-    ],
-    "LINK": [
-     10,
-     42
-    ],
-    "LOT": [
-     8,
-     54
-    ],
-    "MAGA": [
-     5,
-     74
-    ],
-    "META": [
-     17,
-     20
-    ],
-    "MRVL": [
-     5,
-     72
-    ],
-    "MS": [
-     5,
-     71
-    ],
-    "MSFT": [
-     14,
-     26
-    ],
-    "MSTR": [
-     15,
-     25
-    ],
-    "MU": [
-     40,
-     6
-    ],
-    "NBIS": [
-     24,
-     13
-    ],
-    "NOW": [
-     6,
-     57
-    ],
-    "NVDA": [
-     328,
-     1
-    ],
-    "NYT": [
-     17,
-     19
-    ],
-    "ON": [
-     6,
-     59
-    ],
-    "ORCL": [
-     12,
-     33
-    ],
-    "PS": [
-     8,
-     50
-    ],
-    "QQQ": [
-     94,
-     3
-    ],
-    "QQQM": [
-     5,
-     76
-    ],
-    "RC": [
-     5,
-     77
-    ],
-    "RDDT": [
-     14,
-     28
-    ],
-    "SCHD": [
-     6,
-     62
-    ],
-    "SGOV": [
-     6,
-     65
-    ],
-    "SMCI": [
-     13,
-     30
-    ],
-    "SMH": [
-     11,
-     35
-    ],
-    "SNAP": [
-     5,
-     73
-    ],
-    "SNDK": [
-     29,
-     12
-    ],
-    "SO": [
-     6,
-     58
-    ],
-    "SOXL": [
-     34,
-     9
-    ],
-    "SOXX": [
-     18,
-     18
-    ],
-    "SPCX": [
-     9,
-     45
-    ],
-    "SPY": [
-     143,
-     2
-    ],
-    "SQQQ": [
-     6,
-     63
-    ],
-    "TQQQ": [
-     13,
-     31
-    ],
-    "TSLA": [
-     15,
-     23
-    ],
-    "TSM": [
-     10,
-     37
-    ],
-    "TTWO": [
-     9,
-     43
-    ],
-    "UNH": [
-     5,
-     70
-    ],
-    "UP": [
-     10,
-     41
-    ],
-    "VC": [
-     8,
-     49
-    ],
-    "VGT": [
-     7,
-     55
-    ],
-    "VOO": [
-     38,
-     7
-    ],
-    "VT": [
-     30,
-     11
-    ],
-    "VTI": [
-     10,
-     40
-    ],
-    "YOU": [
-     6,
-     67
-    ]
-   },
-   "shown": [
-    "SMCI",
-    "IP",
-    "COST",
-    "SNAP",
-    "RDDT"
-   ],
-   "ts": "2026-11-23T01:39:59Z"
-  },
   {
    "rows": {
     "AAA": [
@@ -5568,6 +5181,238 @@
     "COST"
    ],
    "ts": "2026-12-04T19:51:41Z"
+  },
+  {
+   "rows": {
+    "AG": [
+     33,
+     5
+    ],
+    "ALL": [
+     6,
+     38
+    ],
+    "AM": [
+     24,
+     10
+    ],
+    "AMD": [
+     25,
+     8
+    ],
+    "API": [
+     5,
+     55
+    ],
+    "ATR": [
+     5,
+     53
+    ],
+    "ATS": [
+     7,
+     36
+    ],
+    "AVGO": [
+     6,
+     37
+    ],
+    "BYND": [
+     5,
+     52
+    ],
+    "CBOE": [
+     6,
+     39
+    ],
+    "CD": [
+     6,
+     43
+    ],
+    "CIA": [
+     19,
+     11
+    ],
+    "DC": [
+     7,
+     35
+    ],
+    "DJT": [
+     6,
+     45
+    ],
+    "DTE": [
+     25,
+     9
+    ],
+    "ES": [
+     9,
+     25
+    ],
+    "ET": [
+     30,
+     6
+    ],
+    "EU": [
+     6,
+     44
+    ],
+    "GLP": [
+     14,
+     16
+    ],
+    "GOOG": [
+     8,
+     26
+    ],
+    "HOOD": [
+     7,
+     34
+    ],
+    "HR": [
+     5,
+     51
+    ],
+    "IBKR": [
+     13,
+     17
+    ],
+    "ICE": [
+     5,
+     47
+    ],
+    "INTC": [
+     8,
+     27
+    ],
+    "IQ": [
+     5,
+     50
+    ],
+    "IT": [
+     14,
+     14
+    ],
+    "JUST": [
+     5,
+     54
+    ],
+    "LAES": [
+     8,
+     31
+    ],
+    "LLY": [
+     8,
+     28
+    ],
+    "MAGA": [
+     10,
+     23
+    ],
+    "MSTR": [
+     43,
+     4
+    ],
+    "MU": [
+     29,
+     7
+    ],
+    "NBIS": [
+     11,
+     20
+    ],
+    "NOW": [
+     5,
+     48
+    ],
+    "NVDA": [
+     301,
+     1
+    ],
+    "NYT": [
+     17,
+     12
+    ],
+    "OPEN": [
+     7,
+     33
+    ],
+    "PB": [
+     14,
+     15
+    ],
+    "QQQ": [
+     44,
+     3
+    ],
+    "SF": [
+     10,
+     22
+    ],
+    "SMA": [
+     6,
+     46
+    ],
+    "SMCI": [
+     6,
+     41
+    ],
+    "SNDK": [
+     11,
+     21
+    ],
+    "SO": [
+     6,
+     40
+    ],
+    "SOXL": [
+     12,
+     18
+    ],
+    "SOXS": [
+     11,
+     19
+    ],
+    "SPCX": [
+     8,
+     29
+    ],
+    "SPY": [
+     54,
+     2
+    ],
+    "TD": [
+     5,
+     49
+    ],
+    "TSLA": [
+     9,
+     24
+    ],
+    "UI": [
+     7,
+     32
+    ],
+    "UP": [
+     6,
+     42
+    ],
+    "VOO": [
+     17,
+     13
+    ],
+    "YOU": [
+     8,
+     30
+    ]
+   },
+   "shown": [
+    "AG",
+    "GLP",
+    "PB",
+    "IBKR",
+    "NYT"
+   ],
+   "ts": "2026-12-07T02:31:36Z"
   }
  ]
 }
