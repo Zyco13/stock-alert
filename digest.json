@@ -3,171 +3,6 @@
   {
    "alerted": false,
    "new": true,
-   "price": 36.37,
-   "score": 29.37,
-   "sentiment": null,
-   "spy": 714.59,
-   "stage": "moving",
-   "ticker": "AMBA",
-   "ts": "2026-11-25T20:36:45Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 25.6,
-   "score": 27.6,
-   "sentiment": null,
-   "spy": 714.59,
-   "stage": "early",
-   "ticker": "ASTS",
-   "ts": "2026-11-25T20:36:45Z"
-  },
-  {
-   "alerted": false,
-   "new": false,
-   "price": 291.67,
-   "score": 26.85,
-   "sentiment": null,
-   "spy": 714.59,
-   "stage": "early",
-   "ticker": "DELL",
-   "ts": "2026-11-25T20:36:45Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 46.59,
-   "score": 17.73,
-   "sentiment": null,
-   "spy": 714.59,
-   "stage": "early",
-   "ticker": "RKLB",
-   "ts": "2026-11-25T20:36:45Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 1088.315,
-   "score": 16.69,
-   "sentiment": null,
-   "spy": 714.59,
-   "stage": "early",
-   "ticker": "COST",
-   "ts": "2026-11-25T20:36:45Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 28.3,
-   "score": 17.22,
-   "sentiment": null,
-   "spy": 716.7,
-   "stage": "early",
-   "ticker": "NP",
-   "ts": "2026-11-26T20:28:28Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 35.07,
-   "score": 12.96,
-   "sentiment": null,
-   "spy": 716.7,
-   "stage": "early",
-   "ticker": "AA",
-   "ts": "2026-11-26T20:28:28Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 20.31,
-   "score": 9.63,
-   "sentiment": null,
-   "spy": 716.7,
-   "stage": "early",
-   "ticker": "FCF",
-   "ts": "2026-11-26T20:28:28Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 342.34,
-   "score": 6.45,
-   "sentiment": null,
-   "spy": 716.7,
-   "stage": "early",
-   "ticker": "TSM",
-   "ts": "2026-11-26T20:28:28Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 1.01,
-   "score": 4.86,
-   "sentiment": null,
-   "spy": 716.7,
-   "stage": "late",
-   "ticker": "MSS",
-   "ts": "2026-11-26T20:28:28Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 33.35,
-   "score": 21.2,
-   "sentiment": null,
-   "spy": 728.32,
-   "stage": "early",
-   "ticker": "PS",
-   "ts": "2026-11-27T20:14:39Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 400.0,
-   "score": 21.12,
-   "sentiment": null,
-   "spy": 728.32,
-   "stage": "early",
-   "ticker": "TSLA",
-   "ts": "2026-11-27T20:14:39Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 213.65,
-   "score": 18.04,
-   "sentiment": null,
-   "spy": 728.32,
-   "stage": "early",
-   "ticker": "SAP",
-   "ts": "2026-11-27T20:14:39Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 73.02,
-   "score": 16.78,
-   "sentiment": null,
-   "spy": 728.32,
-   "stage": "early",
-   "ticker": "ES",
-   "ts": "2026-11-27T20:14:39Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
-   "price": 492.85,
-   "score": 15.12,
-   "sentiment": null,
-   "spy": 728.32,
-   "stage": "early",
-   "ticker": "MSFT",
-   "ts": "2026-11-27T20:14:39Z"
-  },
-  {
-   "alerted": false,
-   "new": true,
    "price": 20.34,
    "score": 10.35,
    "sentiment": null,
@@ -1374,349 +1209,64 @@
    "stage": "early",
    "ticker": "IREN",
    "ts": "2026-12-25T17:54:27Z"
+  },
+  {
+   "alerted": false,
+   "new": true,
+   "price": 61.62,
+   "score": 21.63,
+   "sentiment": null,
+   "spy": 740.23,
+   "stage": "early",
+   "ticker": "MT",
+   "ts": "2026-12-28T01:02:52Z"
+  },
+  {
+   "alerted": false,
+   "new": true,
+   "price": 141.83,
+   "score": 13.24,
+   "sentiment": null,
+   "spy": 740.23,
+   "stage": "early",
+   "ticker": "NVDA",
+   "ts": "2026-12-28T01:02:52Z"
+  },
+  {
+   "alerted": false,
+   "new": true,
+   "price": 28.39,
+   "score": 11.04,
+   "sentiment": null,
+   "spy": 740.23,
+   "stage": "early",
+   "ticker": "MD",
+   "ts": "2026-12-28T01:02:52Z"
+  },
+  {
+   "alerted": false,
+   "new": true,
+   "price": 289.2,
+   "score": 8.28,
+   "sentiment": null,
+   "spy": 740.23,
+   "stage": "early",
+   "ticker": "GOOG",
+   "ts": "2026-12-28T01:02:52Z"
+  },
+  {
+   "alerted": false,
+   "new": true,
+   "price": 65.9,
+   "score": 6.17,
+   "sentiment": null,
+   "spy": 740.23,
+   "stage": "early",
+   "ticker": "MSTR",
+   "ts": "2026-12-28T01:02:52Z"
   }
  ],
  "snapshots": [
-  {
-   "rows": {
-    "AAPL": [
-     16,
-     28
-    ],
-    "AGI": [
-     6,
-     67
-    ],
-    "ALL": [
-     8,
-     46
-    ],
-    "AM": [
-     22,
-     25
-    ],
-    "AMD": [
-     54,
-     8
-    ],
-    "AMZN": [
-     22,
-     24
-    ],
-    "ASTS": [
-     9,
-     44
-    ],
-    "AVGO": [
-     45,
-     10
-    ],
-    "BE": [
-     7,
-     58
-    ],
-    "CAT": [
-     6,
-     61
-    ],
-    "CC": [
-     5,
-     73
-    ],
-    "CD": [
-     5,
-     81
-    ],
-    "CL": [
-     6,
-     62
-    ],
-    "CMG": [
-     7,
-     54
-    ],
-    "COST": [
-     14,
-     30
-    ],
-    "CRWV": [
-     22,
-     27
-    ],
-    "DC": [
-     11,
-     37
-    ],
-    "DELL": [
-     16,
-     29
-    ],
-    "DOW": [
-     5,
-     70
-    ],
-    "DTE": [
-     56,
-     7
-    ],
-    "ES": [
-     7,
-     55
-    ],
-    "ET": [
-     24,
-     22
-    ],
-    "EU": [
-     9,
-     45
-    ],
-    "FCF": [
-     8,
-     52
-    ],
-    "GE": [
-     8,
-     47
-    ],
-    "GME": [
-     49,
-     9
-    ],
-    "GO": [
-     5,
-     74
-    ],
-    "GOOG": [
-     146,
-     3
-    ],
-    "GOOGL": [
-     83,
-     6
-    ],
-    "HOOD": [
-     8,
-     53
-    ],
-    "IBKR": [
-     7,
-     57
-    ],
-    "INTC": [
-     12,
-     32
-    ],
-    "IP": [
-     5,
-     71
-    ],
-    "IQ": [
-     9,
-     42
-    ],
-    "IREN": [
-     12,
-     35
-    ],
-    "IT": [
-     27,
-     21
-    ],
-    "IWM": [
-     6,
-     68
-    ],
-    "JUST": [
-     5,
-     76
-    ],
-    "KO": [
-     6,
-     60
-    ],
-    "LINK": [
-     12,
-     36
-    ],
-    "LOT": [
-     5,
-     82
-    ],
-    "MAGA": [
-     5,
-     77
-    ],
-    "META": [
-     36,
-     14
-    ],
-    "MS": [
-     6,
-     64
-    ],
-    "MSFT": [
-     44,
-     11
-    ],
-    "MSTR": [
-     43,
-     12
-    ],
-    "MU": [
-     126,
-     4
-    ],
-    "NBIS": [
-     29,
-     20
-    ],
-    "NET": [
-     10,
-     39
-    ],
-    "NFLX": [
-     30,
-     17
-    ],
-    "NKE": [
-     5,
-     72
-    ],
-    "NOW": [
-     33,
-     15
-    ],
-    "NVDA": [
-     608,
-     1
-    ],
-    "OG": [
-     7,
-     59
-    ],
-    "OI": [
-     8,
-     49
-    ],
-    "ORCL": [
-     31,
-     16
-    ],
-    "PANW": [
-     6,
-     66
-    ],
-    "PFG": [
-     8,
-     48
-    ],
-    "PL": [
-     14,
-     31
-    ],
-    "QQQ": [
-     102,
-     5
-    ],
-    "QQQM": [
-     6,
-     69
-    ],
-    "RDDT": [
-     10,
-     40
-    ],
-    "RKLB": [
-     12,
-     34
-    ],
-    "SMCI": [
-     9,
-     41
-    ],
-    "SNDK": [
-     24,
-     23
-    ],
-    "SO": [
-     6,
-     63
-    ],
-    "SOXL": [
-     30,
-     18
-    ],
-    "SOXS": [
-     5,
-     79
-    ],
-    "SPCX": [
-     29,
-     19
-    ],
-    "SPY": [
-     293,
-     2
-    ],
-    "TLT": [
-     9,
-     43
-    ],
-    "TQQQ": [
-     8,
-     51
-    ],
-    "TSLA": [
-     37,
-     13
-    ],
-    "TSM": [
-     10,
-     38
-    ],
-    "UP": [
-     5,
-     80
-    ],
-    "USO": [
-     5,
-     75
-    ],
-    "VC": [
-     7,
-     56
-    ],
-    "VOO": [
-     22,
-     26
-    ],
-    "VT": [
-     8,
-     50
-    ],
-    "VTI": [
-     5,
-     78
-    ],
-    "WB": [
-     6,
-     65
-    ],
-    "YOU": [
-     12,
-     33
-    ]
-   },
-   "shown": [
-    "NFLX",
-    "GOOG",
-    "MSTR",
-    "DELL",
-    "PFG"
-   ],
-   "ts": "2026-12-12T04:27:44Z"
-  },
   {
    "rows": {
     "AGI": [
@@ -4800,6 +4350,106 @@
     "IREN"
    ],
    "ts": "2026-12-25T17:54:27Z"
+  },
+  {
+   "rows": {
+    "AMD": [
+     9,
+     10
+    ],
+    "DTE": [
+     9,
+     11
+    ],
+    "EU": [
+     6,
+     18
+    ],
+    "GOOG": [
+     12,
+     7
+    ],
+    "GOOGL": [
+     5,
+     22
+    ],
+    "IT": [
+     5,
+     20
+    ],
+    "MD": [
+     9,
+     12
+    ],
+    "META": [
+     7,
+     17
+    ],
+    "MSTR": [
+     9,
+     13
+    ],
+    "MT": [
+     14,
+     4
+    ],
+    "MU": [
+     10,
+     9
+    ],
+    "NVDA": [
+     61,
+     1
+    ],
+    "QQQ": [
+     24,
+     3
+    ],
+    "SGOV": [
+     14,
+     6
+    ],
+    "SOXL": [
+     7,
+     15
+    ],
+    "SPCX": [
+     5,
+     21
+    ],
+    "SPY": [
+     47,
+     2
+    ],
+    "TSLA": [
+     10,
+     8
+    ],
+    "TSM": [
+     5,
+     19
+    ],
+    "VOO": [
+     14,
+     5
+    ],
+    "VT": [
+     8,
+     14
+    ],
+    "VTI": [
+     7,
+     16
+    ]
+   },
+   "shown": [
+    "MT",
+    "NVDA",
+    "MD",
+    "GOOG",
+    "MSTR"
+   ],
+   "ts": "2026-12-28T01:02:52Z"
   }
  ]
 }
